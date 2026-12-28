@@ -1,62 +1,80 @@
 <!doctype html>
 <html lang="ja">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>創作プロジェクト | 神室の国で、ぼくたちは</title>
-<link rel="stylesheet" href="../assets/css/style.css">
-<script src="../assets/js/main.js" defer></script>
-<style>
-.project-feature{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(300px,.88fr);gap:clamp(28px,5vw,64px);align-items:center;margin-top:42px;padding:clamp(18px,3vw,30px);border:1px solid #484a3e;background:linear-gradient(145deg,#292b25,#1e201c)}
-.project-visual{margin:0;overflow:hidden;background:#111;aspect-ratio:1.65}
-.project-visual img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 43%}
-.project-copy .project-name{font:500 clamp(28px,4vw,42px)/1.25 var(--mono);letter-spacing:.04em;margin:10px 0 2px;color:#e9e2d5}
-.project-copy .project-reading{font-size:13px;letter-spacing:.2em;color:var(--accent);margin:0 0 20px}
-.project-copy .project-members{font:10px var(--mono);letter-spacing:.18em;color:#aaa995;margin:0 0 22px}
-.project-copy .project-description{font-size:13px;line-height:2.25;color:#d0ccbf;margin:0}
-.project-copy .project-tagline{font:italic 15px var(--mono);letter-spacing:.06em;color:#d8c9b9;margin:24px 0 5px}
-.project-copy .project-translation{font-size:12px;color:#aaa995;margin:0 0 24px}
-.project-meta{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 26px}
-.project-meta span{border:1px solid #555548;padding:5px 9px;font:9px var(--mono);letter-spacing:.08em;color:#bdb9a9}
-.project-link{display:inline-flex;align-items:center;gap:24px;border:1px solid var(--accent);padding:11px 16px;color:#e5e4d4;font-size:11px;letter-spacing:.08em;background:rgba(18,21,17,.45)}
-.project-link:hover{background:rgba(184,189,145,.15)}
-@media(max-width:800px){.project-feature{grid-template-columns:1fr;gap:25px;margin-top:28px;padding:15px}.project-visual{aspect-ratio:1.25}.project-copy .project-name{font-size:30px}}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171916">
+  <meta name="description" content="DLaMAchic-k — 紗宵と暁那によるツインボーカル・アイドルユニット。">
+  <title>創作プロジェクト | 神室の国で、ぼくたちは</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <script src="../assets/js/main.js" defer></script>
+  <style>
+    .project-entry{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,4vw,52px);align-items:center;margin-top:38px;padding:clamp(18px,3vw,30px);background:linear-gradient(145deg,#2c2f28,#20221e);border:1px solid #484a3e}
+    .project-entry figure{margin:0;overflow:hidden;background:#171916}
+    .project-entry figure img{display:block;width:100%;height:auto;aspect-ratio:1.65;object-fit:cover}
+    .project-entry h2{font-size:clamp(27px,3.5vw,39px);font-weight:500;letter-spacing:.04em;line-height:1.3;margin:12px 0 0}
+    .project-reading{font:11px var(--mono);letter-spacing:.2em;color:var(--accent);margin:5px 0 17px}
+    .project-members{font:10px var(--mono);letter-spacing:.16em;color:var(--muted);margin:0 0 20px}
+    .project-description{font-size:13px;line-height:2.15;color:#d0ccbf;margin:0}
+    .project-motto{font:italic 15px var(--mono);letter-spacing:.04em;color:#d4cdbb;margin:22px 0 2px}
+    .project-translation{font-size:12px;color:var(--muted);margin:0 0 23px}
+    .project-tags{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 24px}
+    .project-tags span{border:1px solid var(--line);padding:4px 9px;color:var(--muted);font:9px var(--mono);letter-spacing:.08em}
+    @media(max-width:800px){.project-entry{grid-template-columns:1fr;margin-top:26px;padding:15px;gap:22px}.project-entry figure img{aspect-ratio:1.35}.project-entry h2{font-size:30px}}
+  </style>
 </head>
 <body>
-<header class="site-header">
-<a class="brand" href="../index.html"><span class="brand-mark">K</span><span><strong>KAMURO ARCHIVE</strong><small>CREATIVE UNIVERSE</small></span></a>
-<button class="menu-toggle" aria-expanded="false" aria-controls="site-nav">MENU <span>＋</span></button>
-<nav class="site-nav" id="site-nav">
-<a href="../index.html">HOME</a><a href="../characters/index.html">CHARACTERS</a><a href="../worlds/index.html">WORLDS</a><a href="../stories/index.html">STORIES</a><a href="../projects/index.html" aria-current="page">PROJECTS</a><a href="../about.html">ABOUT</a>
-</nav>
-</header>
-<main>
-<section class="section">
-<p class="eyebrow">PROJECTS / ARCHIVE FILE</p>
-<h1>創作プロジェクト</h1>
-<p>DLaMAchic-kをはじめとする、独立した創作企画を紹介します。</p>
+  <a class="skip-link" href="#main">本文へ移動</a>
+  <header class="site-header">
+    <a class="brand" href="../index.html" aria-label="神室の国で、ぼくたちは ホーム">
+      <span class="brand-mark">K</span><span><strong>KAMURO ARCHIVE</strong><small>CREATIVE UNIVERSE</small></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">MENU <span>＋</span></button>
+    <nav class="site-nav" id="site-nav" aria-label="メインメニュー">
+      <a href="../index.html">HOME</a>
+      <a href="../characters/index.html">CHARACTERS</a>
+      <a href="../worlds/index.html">WORLDS</a>
+      <a href="../stories/index.html">STORIES</a>
+      <a href="index.html" aria-current="page">PROJECTS</a>
+      <a href="../about.html">ABOUT</a>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="section">
+      <div class="section-heading">
+        <p class="eyebrow">PROJECTS / ARCHIVE FILE</p>
+        <h1>創作プロジェクト</h1>
+      </div>
+      <p class="section-note">DLaMAchic-kをはじめとする、独立した創作企画を紹介します。</p>
 
-<article class="project-feature">
-<figure class="project-visual">
-<img src="../images/IMG_4405.PNG" alt="白銀の髪の暁那とミントグリーンの髪の紗宵が、黒を基調とした華やかな衣装で寄り添うDLaMAchic-kのキービジュアル">
-</figure>
-<div class="project-copy">
-<span class="card-number">FILE 001 / PROJECT ACTIVE</span>
-<h2 class="project-name">DLaMAchic-k</h2>
-<p class="project-reading">ドラマチック</p>
-<p class="project-members">SAYOI × AKINA</p>
-<p class="project-description">二人でひとつの物語を奏でる、ツインボーカル・アイドルユニット。<br><br>紗宵と暁那。異なる個性を持ちながら、双子のように寄り添い、互いを映し合う二人。歌とダンス、そしてステージの上で紡ぐ表現を通して、観る人の日常にドラマを届ける。<br><br>可憐に、華やかに、ときに大胆に。<br>二人が描くのは、誰にも真似できない唯一無二のステージ。</p>
-<p class="project-tagline">Don't Leave Me Alone.</p>
-<p class="project-translation">――ひとりにしないで。その想いを、二人の物語に。</p>
-<div class="project-meta"><span>IDOL UNIT</span><span>MUSIC</span><span>ENTERTAINMENT</span></div>
-<a class="project-link" href="https://dlamachic-k.github.io/DLaMAchic-k/index.html" target="_blank" rel="noopener noreferrer">OFFICIAL WEBSITE <span aria-hidden="true">↗</span></a>
-</div>
-</article>
-
-<p style="margin-top:32px"><a class="primary-link" href="../index.html">← HOMEへ戻る</a></p>
-</section>
-</main>
-<footer class="site-footer"><a class="footer-title" href="../index.html">神室の国で、ぼくたちは</a><span>KAMURO ARCHIVE</span><a href="#">PAGE TOP ↑</a></footer>
+      <article class="project-entry">
+        <figure>
+          <img src="../images/IMG_4405.PNG" alt="白銀の髪の暁那とミントグリーンの髪の紗宵が、黒を基調とした華やかな衣装で寄り添うDLaMAchic-kのキービジュアル">
+        </figure>
+        <div>
+          <span class="card-number">FILE 001 / PROJECT ACTIVE</span>
+          <h2>DLaMAchic-k</h2>
+          <p class="project-reading">ドラマチック</p>
+          <p class="project-members">SAYOI × AKINA</p>
+          <p class="project-description">
+            二人でひとつの物語を奏でる、ツインボーカル・アイドルユニット。<br><br>
+            紗宵と暁那。異なる個性を持ちながら、双子のように寄り添い、互いを映し合う二人。歌とダンス、そしてステージの上で紡ぐ表現を通して、観る人の日常にドラマを届ける。<br><br>
+            可憐に、華やかに、ときに大胆に。<br>
+            二人が描くのは、誰にも真似できない唯一無二のステージ。
+          </p>
+          <p class="project-motto">Don't Leave Me Alone.</p>
+          <p class="project-translation">――ひとりにしないで。その想いを、二人の物語に。</p>
+          <div class="project-tags"><span>IDOL UNIT</span><span>MUSIC</span><span>ENTERTAINMENT</span></div>
+          <a class="primary-link" href="https://dlamachic-k.github.io/DLaMAchic-k/index.html" target="_blank" rel="noopener noreferrer">公式サイトを見る <span>↗</span></a>
+        </div>
+      </article>
+      <p style="margin-top:32px"><a class="primary-link" href="../index.html">← HOMEへ戻る</a></p>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <a class="footer-title" href="../index.html">神室の国で、ぼくたちは</a>
+    <span>KAMURO ARCHIVE © <span id="year">2026</span></span>
+    <a href="#main">PAGE TOP ↑</a>
+  </footer>
 </body>
 </html>
