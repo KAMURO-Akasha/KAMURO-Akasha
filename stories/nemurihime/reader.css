@@ -49,3 +49,30 @@ html[data-avatars="off"] .reader-dialogue{gap:0}
 .reader-nav{display:flex;justify-content:space-between;gap:1rem;margin:2.5rem 0 1rem;padding-top:1rem;border-top:1px solid var(--line)}
 .reader-nav a{color:var(--accent)}
 .reader-character-note{font-size:.85rem;color:var(--muted);margin:.25rem 0 1.5rem}
+
+/* KAMURO story reading layout */
+.story-reader{width:min(100% - 40px,760px);margin:0 auto;padding:clamp(42px,7vw,76px) 0 80px}
+.story-reader>.eyebrow{text-align:center;margin-bottom:18px}
+.story-reader>h1{margin:0;text-align:center;font:500 11px/1.8 var(--mono);letter-spacing:.18em;color:var(--accent)}
+.story-reader>h2{max-width:22em;margin:12px auto 0;text-align:center;font:500 clamp(23px,4vw,34px)/1.75 "Noto Serif JP","Yu Mincho",serif;letter-spacing:.07em}
+.story-reader>h2:after{content:"";display:block;width:52px;height:1px;background:var(--rust);margin:26px auto 38px}
+.story-reader>p:not(.eyebrow):not(.reader-character-note):not(.publication-date){color:#c4c0b3;font-size:13px;line-height:2.15;text-align:center}
+.publication-date{margin:16px 0 0;color:var(--muted);font:10px var(--mono);letter-spacing:.08em;text-align:center}
+.reader-prose{max-width:720px;margin:0 auto;font-family:"Noto Serif JP","Yu Mincho","Hiragino Mincho ProN",serif;font-size:clamp(15px,1.8vw,16px);line-height:2.45;letter-spacing:.035em;color:var(--text);overflow-wrap:anywhere}
+.reader-prose p{margin:0 0 1.35em;text-indent:1em}
+.reader-prose p:last-child{margin-bottom:0}
+.reader-prose p.reader-dialogue-text{margin:1.15em 0 1.35em;text-indent:0;padding-left:1em;border-left:1px solid var(--rust);color:#e8e1d1}
+.reader-character-note{margin-top:2rem;color:var(--muted);font-size:11px;line-height:1.8;text-align:center}
+@media(max-width:600px){.story-reader{width:min(100% - 30px,760px)}.reader-prose{line-height:2.35;letter-spacing:.02em}.story-reader>h2{font-size:23px}}
+
+
+/* v5: character portraits beside spoken dialogue */
+.reader-dialogue{display:flex;align-items:flex-start;gap:13px;margin:1.35em 0 1.65em;padding:0;}
+.reader-avatar{display:block;width:48px;height:48px;flex:0 0 48px;object-fit:cover;object-position:center;border-radius:50%;border:1px solid var(--line);background:var(--panel2);}
+.reader-dialogue-content{flex:1;min-width:0;}
+.reader-speaker{display:block;margin:1px 0 5px;color:var(--accent);font:600 11px/1.5 var(--sans);letter-spacing:.08em;}
+.reader-dialogue-text{margin:0!important;padding:0!important;border:0!important;text-indent:0!important;color:var(--text);}
+.reader-dialogue-unidentified .reader-dialogue-content{padding-left:0;}
+html[data-avatars="off"] .reader-avatar{display:none;}
+html[data-avatars="off"] .reader-dialogue{gap:0;}
+@media(max-width:600px){.reader-dialogue{gap:10px;margin:1.2em 0 1.5em}.reader-avatar{width:42px;height:42px;flex-basis:42px}.reader-speaker{font-size:10px}}
