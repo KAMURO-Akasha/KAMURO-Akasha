@@ -17,8 +17,8 @@
 .character-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:stretch}
 .character-card{padding:0;overflow:hidden;min-height:0}
 .character-card:hover{transform:translateY(-3px)}
-.character-portrait{aspect-ratio:4/5;overflow:hidden;background:#cbd9e8}
-.character-portrait img{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
+.character-portrait{height:280px;overflow:hidden;background:#cbd9e8;display:flex;align-items:center;justify-content:center}
+.character-portrait img{display:block;width:100%;height:100%;object-fit:contain;object-position:center}
 .character-content{padding:22px}
 .character-content h2{font-size:23px;font-weight:500;letter-spacing:.05em;margin:8px 0 12px}
 .character-name-en{font:11px var(--mono);letter-spacing:.14em;color:var(--accent);margin-left:8px}
@@ -29,4 +29,4 @@
 .unit-official .eyebrow{margin-bottom:8px}
 .unit-official>p:not(.eyebrow){font-size:13px;color:#c4c0b3;margin:0 0 18px}
 .character-back{margin-top:32px}
-@media(max-width:800px){.character-grid{grid-template-columns:1fr;gap:16px}.unit-intro{padding:22px}.character-content{padding:20px}}
+@media(max-width:800px){.character-grid{grid-template-columns:1fr;gap:16px}.character-portrait{height:250px}.unit-intro{padding:22px}.character-content{padding:20px}}
