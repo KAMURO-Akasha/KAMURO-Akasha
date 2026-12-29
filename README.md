@@ -17,6 +17,6 @@ GitHub Pages向けの静的サイト初期テンプレートです。
 - `projects/` : 創作プロジェクト
 - `assets/css/style.css` : デザイン
 - `assets/js/main.js` : モバイルメニューなど
-- `assets/images/archive-main.png` : トップページ背景画像
+- `assets/images/archive-main.webp` : トップページ背景画像
 
 画像・文章・人物情報は後から差し替えられます。外部フォントが読み込めない環境では端末標準のフォントにフォールバックします。
